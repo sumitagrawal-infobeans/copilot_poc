@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Layout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account-Account Layout</fullName>
+    <layoutSections>
+        <layoutColumns>
+            <layoutItems>
+                <behavior>Required</behavior>
+                <field>Is_New_Feature__c</field>
+            </layoutItems>
+        </layoutColumns>
+        <label>New Feature Section</label>
+        <style>TwoColumnsTopToBottom</style>
+    </layoutSections>
+    <mobileReady>true</mobileReady>
+</Layout>
