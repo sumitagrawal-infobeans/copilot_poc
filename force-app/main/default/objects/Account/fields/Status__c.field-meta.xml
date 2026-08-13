@@ -2,7 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Status__c</fullName>
     <label>Status</label>
-    <inlineHelpText>Field to show that account is active or not.</inlineHelpText>
+    <inlineHelpText>Field to show that account is active, In-Active or On Hold.</inlineHelpText>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
     <type>Picklist</type>
